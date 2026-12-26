@@ -23,7 +23,7 @@ int main() {
                printf("Division by zero is not allowed.\n");
            break;
        default:
-           printf("Invalid operator , try again.\n");
+           printf("Invalid operator , please try again.\n");
    }
    return 0;
 }
